@@ -1,1 +1,1 @@
-Trained model will be saved here after running python train.py.
+Forecast and evaluation output files will be saved here after running python train.py.
